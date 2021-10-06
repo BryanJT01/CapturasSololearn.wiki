@@ -6,6 +6,8 @@
 
 - Actividades
 
+![imagen](https://drive.google.com/file/d/1krbrYS6xQFCn2lCWLCteBElNLjSe6NQJ/view)
+
 - Desafios
 
 - Certificado

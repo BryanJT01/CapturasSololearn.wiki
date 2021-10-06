@@ -2,7 +2,7 @@
 
 - Perfil
 
-![imagen]([![Image from Gyazo](https://i.gyazo.com/d3209ca3c754964ab114f16173f1d318.png)](https://gyazo.com/d3209ca3c754964ab114f16173f1d318))
+<a href="https://gyazo.com/d3209ca3c754964ab114f16173f1d318"><img src="https://i.gyazo.com/d3209ca3c754964ab114f16173f1d318.png" alt="Image from Gyazo" width="380"/></a>
 
 - Actividades
 

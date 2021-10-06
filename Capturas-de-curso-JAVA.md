@@ -1,7 +1,7 @@
 # Capturas de Pantalla de Sololearn
 
 - Perfil
-![image](https://drive.google.com/file/d/1LcJXbD4N_AOiswqyh1NA0Xg6tLJFzQPI/view)
+![image](https://gyazo.com/d3209ca3c754964ab114f16173f1d318)
 - Actividades
 
 - Desafios
